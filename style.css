@@ -1,0 +1,69 @@
+/* style.css */
+body {
+    font-family: 'Outfit', sans-serif;
+    background-color: #0f172a;
+    color: #f8fafc;
+}
+.navbar {
+    background-color: rgba(15, 23, 42, 0.9);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid #1e293b;
+}
+.navbar-brand {
+    font-weight: 800;
+    color: #38bdf8 !important;
+    letter-spacing: 1px;
+}
+.nav-link {
+    color: #cbd5e1 !important;
+    font-weight: 400;
+    transition: color 0.3s;
+}
+.nav-link:hover, .nav-link.active {
+    color: #38bdf8 !important;
+}
+.btn-primary-custom {
+    background: linear-gradient(135deg, #38bdf8, #2563eb);
+    border: none;
+    color: white;
+    font-weight: 600;
+    border-radius: 8px;
+    padding: 10px 20px;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+.btn-primary-custom:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 15px rgba(56, 189, 248, 0.4);
+    color: white;
+}
+.card-custom {
+    background: #1e293b;
+    border: 1px solid #334155;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+.glass-panel {
+    background: rgba(30, 41, 59, 0.7);
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(255,255,255,0.1);
+    border-radius: 16px;
+}
+.hover-lift {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.hover-lift:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 20px 30px rgba(0,0,0,0.3);
+}
+.z-index-2 {
+    z-index: 2;
+}
+.hover-primary { transition: color 0.3s; }
+.hover-primary:hover { color: #38bdf8 !important; }
+.hover-white { transition: color 0.3s; }
+.hover-white:hover { color: white !important; }
+
+/* Order Section Hidden by default */
+#order-section {
+    display: none;
+}
